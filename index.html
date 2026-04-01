@@ -1,0 +1,15 @@
+<input id="marca">
+<input id="quantidade">
+<button onclick="salvar()" >Salvar</button>
+<div id="lista"></div>
+
+let idEditando = null;
+
+async function listar() {
+    const res = await fetch ("http://localhost:3001/computadores");
+    const dados + await res.json();  }
+
+   
+async function salvar(){}
+function editar (){}
+function excluir(){}
